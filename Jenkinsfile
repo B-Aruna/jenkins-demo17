@@ -20,11 +20,11 @@ pipeline {
             steps {
                 echo 'Registering the metadata'
                 registerBuildArtifactMetadata(
-                    name: "jenkins-demo16",
+                    name: "jenkins-demo17",
                     version: "1.0.0",
                     type: "docker",
                     url: "http://localhost:1112",
-                    digest: "6u637064707039346163673930",
+                    digest: "6u637064707039346163693930",
                     label: "pre-prod"
                 )
                 sleep 3
